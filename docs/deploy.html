@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>デプロイ | docs.paqua.life</title>
+    <meta name="theme-color" content="#0b0f14" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">docs.paqua.life</a>
+      <nav>
+        <a class="active" href="/docs/">Docs</a>
+        <a href="/about.html">About</a>
+      </nav>
+    </header>
+    <main class="container prose">
+      <h1>デプロイ</h1>
+      <p>このリポジトリは素のHTML/CSSなので、そのままGitHub Pagesに載ります。</p>
+      <h2>CNAME</h2>
+      <p>カスタムドメイン <code>docs.paqua.life</code> のために、リポジトリ直下に <code>CNAME</code> を配置しています。</p>
+      <h2>GitHub Actions</h2>
+      <p>Actionsの設定内容により、公開先が <code>gh-pages</code> ブランチや <code>docs/</code> ディレクトリ等に変わる場合があります。</p>
+      <ul>
+        <li>もしビルド成果物を別ディレクトリに配置する場合は、<code>CNAME</code> を成果物に含めてください。</li>
+        <li>この構成はビルド不要ですが、将来的にAstroやMkDocsへ移行してもOKです。</li>
+      </ul>
+    </main>
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Paqua</span>
+    </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </body>
+  </html>

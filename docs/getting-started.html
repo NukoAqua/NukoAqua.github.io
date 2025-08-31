@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>はじめに | docs.paqua.life</title>
+    <meta name="theme-color" content="#0b0f14" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">docs.paqua.life</a>
+      <nav>
+        <a class="active" href="/docs/">Docs</a>
+        <a href="/about.html">About</a>
+      </nav>
+    </header>
+
+    <main class="container prose">
+      <h1>はじめに</h1>
+      <p>このサイトは静的ファイルのみで構成されています。ビルドは不要です。</p>
+      <h2>編集手順</h2>
+      <ol>
+        <li><code>index.html</code>や<code>docs/</code>配下のHTMLを編集</li>
+        <li>必要があれば<code>assets/styles.css</code>にスタイルを追加</li>
+        <li>コミット＆プッシュするとGitHub Actionsで公開</li>
+      </ol>
+    </main>
+
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Paqua</span>
+    </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </body>
+  </html>

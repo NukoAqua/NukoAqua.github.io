@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="ja">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>リポジトリ構成 | docs.paqua.life</title>
+    <meta name="theme-color" content="#0b0f14" />
+    <meta name="color-scheme" content="dark" />
+    <link rel="stylesheet" href="/assets/styles.css" />
+  </head>
+  <body>
+    <header class="site-header">
+      <a class="brand" href="/">docs.paqua.life</a>
+      <nav>
+        <a class="active" href="/docs/">Docs</a>
+        <a href="/about.html">About</a>
+      </nav>
+    </header>
+    <main class="container prose">
+      <h1>リポジトリ構成</h1>
+      <pre><code>
+├─ CNAME               # カスタムドメイン設定
+├─ index.html          # トップページ
+├─ about.html          # サイトについて
+├─ 404.html            # Not Found ページ
+├─ assets/
+│  └─ styles.css      # 共通スタイル
+└─ docs/               # ドキュメント群
+   ├─ index.html
+   ├─ getting-started.html
+   ├─ structure.html
+   └─ deploy.html
+      </code></pre>
+    </main>
+    <footer class="site-footer">
+      <span>© <span id="year"></span> Paqua</span>
+    </footer>
+    <script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+  </body>
+  </html>
